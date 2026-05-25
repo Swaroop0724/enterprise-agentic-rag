@@ -1,11 +1,9 @@
-# Core
 fastapi==0.115.0
 uvicorn==0.30.6
 streamlit==1.38.0
 python-dotenv==1.0.1
 pydantic==2.9.2
 
-# LangChain + LangGraph
 langchain==0.3.0
 langchain-community==0.3.0
 langchain-groq==0.2.0
@@ -13,54 +11,28 @@ langchain-huggingface==0.1.0
 langchain-text-splitters==0.3.0
 langgraph==0.2.28
 
-# Vector DB (free, local)
 chromadb==0.5.15
-faiss-cpu==1.8.0
-
-# Embeddings (free, local HuggingFace)
 sentence-transformers==3.1.1
-
-# Sparse retrieval (BM25)
 rank-bm25==0.2.2
 
-# Reranking (free, local)
-# cross-encoder via sentence-transformers
-
-# Graph RAG
+pypdf==4.3.1
+python-docx==1.1.2
 networkx==3.3
 spacy==3.8.2
 
-# Document loading
-pypdf==4.3.1
-python-docx==1.1.2
-unstructured==0.15.13
-
-# Vision
 Pillow==10.4.0
-
-# Memory
 redis==5.1.0
 
-# Auth
 python-jose==3.3.0
 passlib==1.7.4
 bcrypt==4.2.0
 python-multipart==0.0.9
-sqlite3  # built-in
 
-# Web search (free tier)
 tavily-python==0.5.0
-
-# Evaluation
-ragas==0.1.21
 rouge-score==0.1.2
 nltk==3.9.1
 scikit-learn==1.5.2
 
-# Experiment tracking
-mlflow==2.16.2
-
-# Utils
 pandas==2.2.3
 numpy==1.26.4
 plotly==5.24.1
